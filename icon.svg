@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Song Garden">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#37b87f"/>
+      <stop offset="1" stop-color="#12694f"/>
+    </linearGradient>
+    <linearGradient id="petal" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#f0a02c"/>
+      <stop offset="1" stop-color="#ffd978"/>
+    </linearGradient>
+    <path id="p" d="M0 0C26-18 34-72 0-104C-34-72-26-18 0 0Z"/>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#sky)"/>
+  <!-- A note whose head is a flower. -->
+  <path d="M256 214V420" stroke="#fff" stroke-width="26" stroke-linecap="round"/>
+  <path d="M256 398C300 392 344 366 352 312C300 312 262 344 256 398Z" fill="#fff"/>
+  <path d="M256 426C214 424 176 402 164 354C212 350 250 376 256 426Z" fill="#fff" fill-opacity=".82"/>
+  <g fill="url(#petal)" transform="translate(256 178)">
+    <use href="#p"/><use href="#p" transform="rotate(45)"/><use href="#p" transform="rotate(90)"/><use href="#p" transform="rotate(135)"/>
+    <use href="#p" transform="rotate(180)"/><use href="#p" transform="rotate(225)"/><use href="#p" transform="rotate(270)"/><use href="#p" transform="rotate(315)"/>
+  </g>
+  <circle cx="256" cy="178" r="34" fill="#7a3f16"/>
+  <path d="M244 160V196L272 178Z" fill="#fff"/>
+</svg>

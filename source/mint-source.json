@@ -1,0 +1,56 @@
+{
+  "format": 1,
+  "name": "Song Garden",
+  "description": "One plugin that shows everything a Mint plugin can do.",
+  "key": "ZILRPVrF7MUGloF2HTh0QgHTnFh6Q3SDEs9Sko0cx6M=",
+  "serial": 1797638855,
+  "plugins": [
+    {
+      "id": "showcase",
+      "name": "Song Garden",
+      "description": "Songs you play grow into flowers. It shows everything a Mint plugin can do.",
+      "maker": "The Mint authors",
+      "icon": "showcase/icon.svg",
+      "does": [
+        "catalog",
+        "feature"
+      ],
+      "runs_for": [
+        "plugins"
+      ],
+      "protocol": 2,
+      "versions": [
+        {
+          "version": "0.1.0",
+          "packages": {
+            "linux-aarch64": {
+              "file": "showcase/showcase-0.1.0-linux-aarch64.mintplugin",
+              "bytes": 1301183,
+              "sha256": "b4026558f017a12299dcb52f0698573e9496312972efc26c8b1bd56d27d519c2"
+            },
+            "linux-x86_64": {
+              "file": "showcase/showcase-0.1.0-linux-x86_64.mintplugin",
+              "bytes": 1389242,
+              "sha256": "10624d67e24f8688e26cfbbcc4fb559625b2a5424d58aa8928130c8641d6ce1d"
+            }
+          },
+          "asks": [
+            "data",
+            "hears:liked",
+            "hears:played",
+            "knows:names",
+            "may:notices",
+            "may:playlists",
+            "schedule",
+            "service:painter",
+            "shows:actions",
+            "shows:admin",
+            "shows:home",
+            "shows:page",
+            "shows:panel"
+          ]
+        }
+      ]
+    }
+  ]
+}
